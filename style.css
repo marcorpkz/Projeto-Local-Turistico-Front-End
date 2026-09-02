@@ -109,3 +109,34 @@ h4 {
     color: #0C51A7;
     margin-bottom: 60px;
 }
+
+#image3 {
+    border-radius: 30px;
+    width: 100%;
+}
+
+#templo2 h1 {
+    font-size: 36px;
+    padding-top: 10px;
+    margin-left: 20px;
+}
+
+#p3 {
+    color: #333333;
+    margin-top: 8px;
+    margin-right: 27px;
+}
+
+#p4 {
+    color: #1B1B1B;
+    font-weight: bolder;
+    margin-top: 20px;
+    margin-right: 27px;
+}
+
+#templo2 ul {
+    margin-left: 23px;
+    font-weight: bolder;
+    color: #0C51A7;
+    margin-bottom: 60px;
+}
