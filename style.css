@@ -140,3 +140,50 @@ h4 {
     color: #0C51A7;
     margin-bottom: 60px;
 }
+
+#image4 {
+    border-radius: 30px;
+    width: 100%;
+}
+
+#parque h1 {
+    font-size: 36px;
+    padding-top: 10px;
+    margin-left: 20px;
+}
+
+#p5 {
+    color: #333333;
+    margin-top: 8px;
+    margin-right: 27px;
+}
+
+#p6 {
+    color: #1B1B1B;
+    font-weight: bolder;
+    margin-top: 20px;
+    margin-right: 27px;
+}
+
+#casais {
+    margin-left: 23px;
+    font-weight: bolder;
+    color: #591B98;
+}
+
+#familias {
+    margin-left: 23px;
+    font-weight: bolder;
+    color: #E5245E;
+}
+
+#orcamento {
+    margin-left: 23px;
+    font-weight: bolder;
+    color: #E95E10;
+}
+
+#divisor2 {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
