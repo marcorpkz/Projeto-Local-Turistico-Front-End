@@ -14,9 +14,13 @@ body {
     background-color: #F5F4F0;
 }
 
+img {
+    max-width: 100%;
+}
+
 #page {
     box-sizing: border-box;
-    width: 1100px;
+    max-width: 1100px;
     margin-right: auto;
     margin-left: auto;
     padding-top: 80px;
@@ -204,4 +208,67 @@ footer {
 
 ul li::marker {
   color: #1B1B1B;
+}
+
+@media (max-width: 1140px) {
+    #page {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    #page {
+        padding-top: 40px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #titlepage h1,
+    #list h1 {
+        font-size: 28px;
+    }
+
+    #templo h1,
+    #templo2 h1,
+    #parque h1 {
+        font-size: 24px;
+        margin-left: 0;
+    }
+
+    #titlepage p {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    #titlepage img,
+    #image2,
+    #image3,
+    #image4 {
+        border-radius: 16px;
+    }
+
+    #list p,
+    #p1, #p2, #p3, #p4, #p5, #p6 {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    #image2 {
+        margin-top: 40px;
+    }
+
+    #templo ul,
+    #templo2 ul {
+        margin-bottom: 40px;
+    }
+
+    #divisor1 {
+        padding-bottom: 32px;
+    }
+
+    footer {
+        padding-top: 48px;
+        padding-bottom: 24px;
+    }
 }
